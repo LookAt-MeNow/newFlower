@@ -1,0 +1,1302 @@
+===== TOOL OUTPUT ITEM 1 =====
+]0;npm[?25h]0;npm prefix]0;npm]0;npm install[?25l[..................] / idealTree: sill logfile start cleaning logs, removing 2  [..................] / idealTree:flower-shop-frontend: sill idealTree buildDeps [..................] / idealTree:flower-shop-frontend: sill idealTree buildDeps [..................] / idealTree:flower-shop-frontend: sill idealTree buildDeps [..................] / idealTree:flower-shop-frontend: sill idealTree buildDeps [..................] \ idealTree:flower-shop-frontend: sill idealTree buildDeps [..................] | idealTree:flower-shop-frontend: sill idealTree buildDeps [..................] | idealTree:flower-shop-frontend: sill idealTree buildDeps [..................] \ idealTree:flower-shop-frontend: sill idealTree buildDeps [#########.........] | idealTree:flower-shop-frontend: timing idealTree:#root C [#########.........] - idealTree:flower-shop-frontend: timing idealTree:#root C [#########.........] / idealTree:vue-echarts: sill placeDep ROOT vue-demi@0.14. [#########.........] - idealTree:vue-echarts: sill placeDep ROOT vue-demi@0.14. [#########.........] | idealTree:vue-echarts: sill placeDep ROOT vue-demi@0.14. [#########.........] - idealTree:vue-echarts: sill placeDep ROOT vue-demi@0.14. [#########.........] | idealTree:vue-echarts: sill placeDep ROOT vue-demi@0.14. [#########.........] | idealTree:vue-echarts: sill placeDep ROOT vue-demi@0.14. [#########.........] | idealTree:vue-echarts: timing idealTree:node_modules/vue [?25hnpm WARN EBADENGINE Unsupported engine {[25X
+npm WARN EBADENGINE   package: 'sass@1.101.0',[19X
+npm WARN EBADENGINE   required: { node: '>=20.19.0' },[11X
+npm WARN EBADENGINE   current: { node: 'v18.16.1', npm: '9.5.1' }
+npm WARN EBADENGINE }[44X
+npm WARN EBADENGINE Unsupported engine {[25X
+npm WARN EBADENGINE   package: 'chokidar@5.0.0',[17X
+npm WARN EBADENGINE   required: { node: '>= 20.19.0' },[10X
+npm WARN EBADENGINE   current: { node: 'v18.16.1', npm: '9.5.1' }
+npm WARN EBADENGINE }[44X
+npm WARN EBADENGINE Unsupported engine {[25X
+npm WARN EBADENGINE   package: 'readdirp@5.0.0',[17X
+npm WARN EBADENGINE   required: { node: '>= 20.19.0' },[10X
+npm WARN EBADENGINE   current: { node: 'v18.16.1', npm: '9.5.1' }
+npm WARN EBADENGINE }[44X[?25l
+(node:27396) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment varia
+ble to '0' makes TLS connections and HTTPS requests insecure by disabling certif
+icate verification.
+(Use `node --trace-warnings ...` to show where the warning was created)
+npm WARN cleanup Failed to remove some directories [
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\nod
+e_modules\\esbuild',
+npm WARN cleanup     [Error: EBUSY: resource busy or locked, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\esbuild'] {
+npm WARN cleanup       errno: -4082,
+npmWARN cleanup       code: 'EBUSY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\esbuild'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\esbuild',
+npm WARN cleanup     [Error: EBUSY: resource busy or locked, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\esbuild'] {
+npm WARN cleanup       errno: -4082,
+npm WARN cleanup       code: 'EBUSY',
+npm WARN cleanup       syscall: 'rmdir',
+npmWARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\esbuild'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\follow-redirects',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\follow-redirects'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\follow-redirects'
+npm WARNcleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\lodash-unified',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\lodash-unified'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\lodash-unified'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\proxy-from-env',
+npmWARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\proxy-from-env'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\proxy-from-env'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vue-component-type-helpers',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\vue-component-type-helpers'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vue-component-type-helpers'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\mime-types',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\mime-types'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\mime-types'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\mime-db',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\mime-db'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\mime-db'
+npmWARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\lodash-es',
+npmWARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\lodash-es'] {
+npm WARN cleanup       errno: -4051,
+npmWARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\lodash-es'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@types\\lodash-es',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@types\lodash-es'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@types\\lodash-es'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npmWARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\picocolors',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\picocolors'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\picocolors'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@types\\estree',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@types\estree'] {
+npm WARN cleanup       errno: -4051,
+npmWARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@types\\estree'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\is-glob',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\is-glob'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\is-glob'
+npm WARN cleanup     }
+npmWARN cleanup   ],
+npm WARN cleanup   [
+npm WARNcleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\ms',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\ms'] {
+npmWARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\ms'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\axios',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\axios\index.d.ts'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\axios\\index.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npmWARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\chokidar',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\chokidar\handler.d.ts'] {    
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\chokidar\\handler.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\form-data\index.d.ts'] {     
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\index.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARNcleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\echarts',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\echarts\charts.d.ts'] {      
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\echarts\\charts.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\follow-redirects',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\follow-redirects\debug.js'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\follow-redirects\\debug.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\dayjs',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\dayjs\dayjs.min.js'] {       
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\dayjs\\dayjs.min.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\lodash-unified',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\lodash-unified\import.js'] { 
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\lodash-unified\\import.js'
+npm WARNcleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\lodash',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\lodash\after.js'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\lodash\\after.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\proxy-from-env',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\proxy-from-env\index.js'] {  
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\proxy-from-env\\index.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\pinia',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\pinia\index.cjs'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\pinia\\index.cjs'
+npm WARN cleanup     }
+npm WARNcleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\resize-detector',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\resize-detector\index.d.ts']
+{
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARNcleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\resize-detector\\index.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\sass',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\sass\sass.dart.js'] {        
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\sass\\sass.dart.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vue',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\vue\index.js'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vue\\index.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\tslib',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\tslib\tslib.d.ts'] {
+npm]0;npm prefix WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\tslib\\tslib.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\lodash-es',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\lodash-es\after.js'] {       
+npmWARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\lodash-es\\after.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vue-component-type-helpers',
+npm WARNcleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\vue-component-type-helpers\i
+dex.d.ts'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vue-component-type-helpers\\index.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\source-map-js',
+npm WARN]0;npm cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\source-map-js\source-map.d.t
+'] {
+npmWARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\source-map-js\\source-map.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vue-router',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\vue-router\index.js'] {      
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vue-router\\index.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\zrender',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\zrender\index.d.ts'] {       
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\zrender\\index.d.ts'
+npm WARNcleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\normalize-wheel-es',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\normalize-wheel-es\index.d.t
+'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\normalize-wheel-es\\index.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@types\\lodash-es',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\@types\lodash-es\after.d.ts'
+ {
+npm WARN cleanup       errno: -4048,
+npmWARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@types\\lodash-es\\after.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@popperjs\\core',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\@popperjs\core\index.d.ts'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@popperjs\\core\\index.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARNcleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vite',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\vite\client.d.ts'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vite\\client.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\compiler-dom',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\@vue\compiler-dom\index.js']
+{
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\compiler-dom\\index.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@parcel\\watcher',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\@parcel\watcher\index.d.ts']
+{
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@parcel\\watcher\\index.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\is-extglob',
+npm WARNcleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\is-extglob'] {
+npm WARNcleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARNcleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\is-extglob'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npmWARN cleanup   [
+npmWARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@types\\lodash',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\@types\lodash\after.d.ts'] { 
+npm WARN cleanup       errno: -4048,
+npm WARNcleanup       code: 'EPERM',
+npmWARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@types\\lodash\\after.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npmWARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vue-demi',
+npm WARN cleanup     [Error: EPERM: operation not permitted, lstat 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\vue-demi\lib\index.cjs'] {    
+npm WARNcleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'lstat',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vue-demi\\lib\\index.cjs'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\compiler-dom\\node_modules',
+npm WARN cleanup     [Error: EPERM: operation not permitted, lstat 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\compiler-dom\node_module
+\entities\decode.js'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'lstat',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\compiler-dom\\node_modules\\entities\\decode.js'       
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\compiler-sfc\\node_modules',
+npm WARN cleanup     [Error: EPERM: operation not permitted, lstat 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\compiler-sfc\node_module
+\entities\decode.d.ts'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'lstat',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\compiler-sfc\\node_modules\\entities\\decode.d.ts'     
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vue-demi',
+npm WARN cleanup     [Error: EPERM: operation not permitted, lstat 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\vue-demi\lib\index.cjs'] {    
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'lstat',
+npmWARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vue-demi\\lib\\index.cjs'
+npm WARN cleanup     }
+npmWARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\echarts',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\echarts\i18n'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\echarts\\i18n'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\immutable',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\immutable\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\immutable\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\dayjs',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\dayjs\locale'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\dayjs\\locale'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npmWARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\memoize-one',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\memoize-one\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\memoize-one\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\normalize-wheel-es',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\normalize-wheel-es\dist'] {   
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\normalize-wheel-es\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\pinia',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\pinia\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARNcleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\pinia\\dist'
+npm WARN cleanup     }
+npmWARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\resize-detector',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\resize-detector\dist'] {      
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\resize-detector\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vue',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\vue\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vue\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\tslib',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\tslib\modules'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\tslib\\modules'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\source-map-js',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\source-map-js\lib'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\source-map-js\\lib'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vite',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\vite\types'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vite\\types'
+npm WARNcleanup     }
+npm WARN cleanup   ],
+npm WARNcleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\zrender',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\zrender\build'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\zrender\\build'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\shared',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\shared\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\shared\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\async-validator',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\async-validator\dist-web'] {  
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\async-validator\\dist-web'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npmWARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@babel\\helper-string-parser',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@babel\helper-string-parser\l
+b'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARNcleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@babel\\helper-string-parser\\lib'
+npm WARNcleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@types\\lodash',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@types\lodash\common'] {      
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@types\\lodash\\common'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\lodash',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\lodash\fp'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\lodash\\fp'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data',
+npmWARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\lib'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\lib'
+npm WARN cleanup     }
+npmWARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\compiler-sfc',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\compiler-sfc\dist'] {    
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\compiler-sfc\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vitejs\\plugin-vue',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vitejs\plugin-vue\dist'] {   
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npmWARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vitejs\\plugin-vue\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@parcel\\watcher',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@parcel\watcher\scripts'] {   
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@parcel\\watcher\\scripts'
+npmWARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\runtime-dom\\node_modules',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\runtime-dom\node_modules
+csstype'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npmWARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\runtime-dom\\node_modules\\csstype'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npmWARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\es-set-tostringtag',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\es-set
+tostringtag\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\es-set-tostringtag\\test'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\es-errors',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\es-err
+rs\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\es-errors\\test'
+npm WARN cleanup     }
+npmWARN cleanup   ],
+npmWARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\call-bind-apply-helpers',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\call-b
+nd-apply-helpers\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\call-bind-apply-helpers\\test'      
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@popperjs\\core',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@popperjs\core\dist'] {       
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@popperjs\\core\\dist'
+npm WARN cleanup     }
+npmWARN cleanup   ],
+npm WARN cleanup   [
+npmWARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\get-intrinsic',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\get-in
+rinsic\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\get-intrinsic\\test'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\get-proto',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\get-pr
+to\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\get-proto\\test'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\function-bind',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\functi
+n-bind\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\function-bind\\test'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\es-define-property',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\es-def
+ne-property\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npmWARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\es-define-property\\test'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\es-object-atoms',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\es-obj
+ct-atoms\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\es-object-atoms\\test'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\postcss',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\postcss\lib'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\postcss\\lib'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npmWARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\gopd',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\gopd\t
+st'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npmWARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\gopd\\test'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\math-intrinsics',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\math-i
+trinsics\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\math-intrinsics\\test'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\compiler-dom',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\compiler-dom\dist'] {    
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\compiler-dom\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\vue-echarts',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\vue-echarts\scripts'] {       
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\vue-echarts\\scripts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no]0;npm install @esbuild/win32-x64@0.21.5
+e_modules\\form-data\\node_modules\\combined-stream',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\combin
+d-stream\lib'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\combined-stream\\lib'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\dunder-proto',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\dunder
+proto\test'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\dunder-proto\\test'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\form-data\\node_modules\\asynckit',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\form-data\node_modules\asynck
+t\lib'] {
+npm WARNcleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\form-data\\node_modules\\asynckit\\lib'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\https-proxy-agent\\node_modules\\debug',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\https-proxy-agent\node_module
+\debug\src'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\https-proxy-agent\\node_modules\\debug\\src'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\runtime-dom',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\runtime-dom\dist'] {     
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\runtime-dom\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@parcel\\watcher\\node_modules\\detect-libc',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@parcel\watcher\node_modules\
+etect-libc\lib'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@parcel\\watcher\\node_modules\\detect-libc\\lib'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\compiler-sfc\\node_modules\\magic-string',
+npmWARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\compiler-sfc\node_module
+\magic-string\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\compiler-sfc\\node_modules\\magic-string\\dist'        
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vueuse\\core',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vueuse\core\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vueuse\\core\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@parcel\\watcher\\node_modules\\picomatch',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@parcel\watcher\node_modules\
+icomatch\lib'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@parcel\\watcher\\node_modules\\picomatch\\lib'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\compiler-sfc\\node_modules\\@babel\\helper-validator-identifie
+',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\compiler-sfc\node_module
+\@babel\helper-validator-identifier\lib'] {
+npmWARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\compiler-sfc\\node_modules\\@babel\\helper-validator-i
+entifier\\lib'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\compiler-dom\\node_modules\\@babel\\parser',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\compiler-dom\node_module
+\@babel\parser\lib'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\compiler-dom\\node_modules\\@babel\\parser\\lib'       
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@floating-ui\\dom',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@floating-ui\dom\dist'] {     
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@floating-ui\\dom\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\server-renderer',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\server-renderer\dist'] { 
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\server-renderer\\dist'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\runtime-dom\\node_modules\\@vue\\reactivity',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\runtime-dom\node_modules
+@vue\reactivity\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\runtime-dom\\node_modules\\@vue\\reactivity\\dist'     
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@floating-ui\\dom\\node_modules\\@floating-ui\\utils',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@floating-ui\dom\node_modules
+@floating-ui\utils\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@floating-ui\\dom\\node_modules\\@floating-ui\\utils\\dist'  
+npmWARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\async-validator',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\async-validator\dist-types\i
+dex.d.ts'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\async-validator\\dist-types\\index.d.ts'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vueuse\\core\\node_modules\\@vueuse\\metadata',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vueuse\core\node_modules\@vu
+use\metadata\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vueuse\\core\\node_modules\\@vueuse\\metadata\\dist'        
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\@vue\\compiler-sfc\\node_modules\\@vue\\compiler-ssr',
+npm WARN cleanup     [Error: ENOTEMPTY: directory not empty, rmdir 'C:\Users\29
+95\Desktop\work\flower-shop-frontend\node_modules\@vue\compiler-sfc\node_module
+\@vue\compiler-ssr\dist'] {
+npm WARN cleanup       errno: -4051,
+npm WARN cleanup       code: 'ENOTEMPTY',
+npm WARN cleanup       syscall: 'rmdir',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\@vue\\compiler-sfc\\node_modules\\@vue\\compiler-ssr\\dist'  
+npm WARN cleanup     }
+npm WARNcleanup   ],
+npm WARN cleanup   [
+npm WARN cleanup     'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\no
+e_modules\\element-plus',
+npm WARN cleanup     [Error: EPERM: operation not permitted, unlink 'C:\Users\2
+795\Desktop\work\flower-shop-frontend\node_modules\element-plus\dist\index.full
+js'] {
+npm WARN cleanup       errno: -4048,
+npm WARN cleanup       code: 'EPERM',
+npm WARN cleanup       syscall: 'unlink',
+npm WARN cleanup       path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-fron
+end\\node_modules\\element-plus\\dist\\index.full.js'
+npm WARN cleanup     }
+npm WARN cleanup   ],
+npm WARN cleanup   ... 36 more items
+npm WARN cleanup ]
+[?25h
+npm ERR! path C:\Users\29795\Desktop\work\flower-shop-frontend\node_modules\vue
+echarts\node_modules\vue-demi
+npm ERR! command failed
+npm ERR! command C:\Windows\system32\cmd.exe /d /s /c node ./scripts/postinstal
+.js
+npm ERR! node:internal/fs/utils:347
+npm ERR!     throw err;
+npm ERR!     ^
+npm ERR!
+npm ERR! Error: EPERM: operation not permitted, open 'C:\Users\29795\Desktop\wo
+k\flower-shop-frontend\node_modules\vue-echarts\node_modules\vue-demi\lib\index
+cjs'
+npm ERR!     at Object.openSync (node:fs:601:3)
+npm ERR!     at Object.writeFileSync (node:fs:2249:35)
+npm ERR!     at copy (C:\Users\29795\Desktop\work\flower-shop-frontend\node_mod
+les\vue-echarts\node_modules\vue-demi\scripts\utils.js:24:6)
+npm ERR!     at switchVersion (C:\Users\29795\Desktop\work\flower-shop-frontend
+node_modules\vue-echarts\node_modules\vue-demi\scripts\utils.js:52:3)
+npm ERR!     at Object.<anonymous> (C:\Users\29795\Desktop\work\flower-shop-fro
+tend\node_modules\vue-echarts\node_modules\vue-demi\scripts\postinstall.js:15:3)
+npm ERR!     at Module._compile (node:internal/modules/cjs/loader:1256:14)      
+npm ERR!     at Module._extensions..js (node:internal/modules/cjs/loader:1310:1
+)
+npm ERR!     at Module.load (node:internal/modules/cjs/loader:1119:32)
+npm ERR!     at Module._load (node:internal/modules/cjs/loader:960:12)
+npm ERR!     at Function.executeUserEntryPoint [as runMain] (node:internal/modu
+es/run_main:81:12) {
+npm ERR!   errno: -4048,
+npm ERR!   syscall: 'open',
+npm ERR!   code: 'EPERM',
+npm ERR!   path: 'C:\\Users\\29795\\Desktop\\work\\flower-shop-frontend\\node_m
+dules\\vue-echarts\\node_modules\\vue-demi\\lib\\index.cjs'
+npm ERR! }
+npm ERR!
+npm ERR! Node.js v18.16.1
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\29795\AppData\Local\npm-cache\_logs\2026-07-07T03_27_43_8
+4Z-debug-0.log
+]0;C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe

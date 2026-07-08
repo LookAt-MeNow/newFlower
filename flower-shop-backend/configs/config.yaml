@@ -1,0 +1,35 @@
+server:
+  port: 8080
+  mode: debug # debug, release, test
+
+database:
+  host: localhost
+  port: 3306
+  user: root
+  password: root
+  dbname: flower_shop
+  maxIdleConns: 10
+  maxOpenConns: 100
+
+redis:
+  host: localhost
+  port: 6379
+  password: ""
+  db: 0
+  poolSize: 10
+
+jwt:
+  secret: flower-shop-jwt-secret-key-2024
+  expire: 86400 # 24 hours
+
+wechat:
+  appid: your-appid
+  secret: your-secret
+  mchId: your-mch-id
+  apiKey: your-api-key
+  notifyUrl: https://your-domain.com/api/v1/payment/wechat/notify
+
+log:
+  level: debug
+  format: json
+  output: stdout
